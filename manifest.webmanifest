@@ -1,0 +1,18 @@
+{
+  "name": "Ofensiva — Tudo Feito",
+  "short_name": "Ofensiva",
+  "start_url": "/Ofensiva/",
+  "scope": "/Ofensiva/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100a2b",
+  "theme_color": "#100a2b",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20fill%3D%27%23100a2b%27/%3E%3Cpath%20fill%3D%27%23ff7a00%27%20d%3D%27M288%2080C270%20165%20380%20185%20376%20290C376%20455%20136%20455%20136%20290C136%20235%20135%20205%20145%20160Q170%20165%20205%20205C245%20180%20270%20140%20288%2080Z%27/%3E%3Cpath%20fill%3D%27%23ffd21f%27%20d%3D%27M265%20230C260%20280%20320%20290%20320%20345C320%20432%20192%20432%20192%20345C192%20295%20245%20285%20265%20230Z%27/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
