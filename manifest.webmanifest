@@ -1,4 +1,5 @@
-"name": "Ofensiva — Tudo Feito",
+{
+  "name": "Ofensiva — Tudo Feito",
   "short_name": "Ofensiva",
   "start_url": "/Ofensiva/",
   "scope": "/Ofensiva/",
@@ -12,3 +13,6 @@
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
+    }
+  ]
+}
